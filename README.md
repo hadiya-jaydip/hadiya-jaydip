@@ -2,7 +2,7 @@
 
 **Digital Forensics & Incident Response Specialist | Endpoint, Mobile & Telecom Forensics**
 
-📍 United Arab Emirates · ✉️ [jaydiphadiya0233@gmail.com](mailto:jaydiphadiya0233@gmail.com) · [LinkedIn](https://linkedin.com/in/jaydip-hadiya) · [GitHub](https://github.com/jaydiph)
+📍 United Arab Emirates · ✉️ [jaydiphadiya0233@gmail.com](mailto:jaydiphadiya0233@gmail.com) · [LinkedIn](https://linkedin.com/in/jaydip-hadiya) · [GitHub](https://github.com/hadiya-jaydip)
 
 ---
 
@@ -41,14 +41,14 @@
 - **ScamLens & Offline IPDR Session Analysis Tool (Android / Python)** — Built security-focused tools including an Android MVP concept for the Google AdMob App Incubator Hackathon and an offline telecom log session analyzer.
 
 #### Selected Public Repositories
-- [**Free_PDF_Edditor**](https://github.com/jaydiph/Free_PDF_Edditor) — Client-side, private PDF editor suite built with React & Vite (editing, OCR, converters, and local security vault)
-- [**Free-OCR**](https://github.com/jaydiph/Free-OCR) — Free, fast OCR web app for extracting text from images and PDFs
-- [**ScanMint-Updates**](https://github.com/jaydiph/ScanMint-Updates) — Public update distribution feed (`version.json` and signed release APKs) for ScanMint - Fast PDF Scanner
+- [**Free_PDF_Edditor**](https://github.com/hadiya-jaydip/Free_PDF_Edditor) — Client-side, private PDF editor suite built with React & Vite (editing, OCR, converters, and local security vault)
+- [**Free-OCR**](https://github.com/hadiya-jaydip/Free-OCR) — Free, fast OCR web app for extracting text from images and PDFs
+- [**ScanMint-Updates**](https://github.com/hadiya-jaydip/ScanMint-Updates) — Public update distribution feed (`version.json` and signed release APKs) for ScanMint - Fast PDF Scanner
 
 ---
 
 ### Open-Source Contributions
-- [**iannini25/open-security-agent#97**](https://github.com/iannini25/open-security-agent/pull/97) — Unit tests for `sigma_check.py` validation gates (`S01`–`S06`, multi-document rules, ATT&CK v19 tags) *(Ready for review)*
+- [**iannini25/open-security-agent#97**](https://github.com/iannini25/open-security-agent/pull/97) — Unit tests for `sigma_check.py` validation gates (`S01`–`S06`, multi-document rules, ATT&CK v19 tags) *(Merged — Dec 27, 2026)*
 
 ---
 
