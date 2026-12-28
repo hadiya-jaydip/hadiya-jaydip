@@ -29,7 +29,7 @@
 
 - **Digital Forensics:** Cellebrite UFED, FTK Imager, AccessData FTK, Autopsy, EnCase, The Sleuth Kit, KAPE, Magnet AXIOM, Velociraptor, Oxygen Forensic Detective, Bulk Extractor
 - **Telecom & Network Analysis:** CDR / IPDR / SDR Analysis, Wireshark, TCPDump, Nmap, Scapy
-- **Systems & Scripting:** Python, SQL, PowerShell, Linux Administration, Windows Administration, IT Hardware & Software Support
+- **Systems & Scripting:** Python, C# / .NET, SQL, PowerShell, Linux Administration, Windows Administration, IT Hardware & Software Support
 - **Frameworks & Standards:** MITRE ATT&CK, Chain of Custody, ISO/IEC 27037, NIST SP 800-86, NIST SP 800-61, UAE PDPL & Cybercrime Law Concepts
 
 ---
@@ -41,6 +41,7 @@
 - **ScamLens & Offline IPDR Session Analysis Tool (Android / Python)** — Built security-focused tools including an Android MVP concept for the Google AdMob App Incubator Hackathon and an offline telecom log session analyzer.
 
 #### Selected Public Repositories
+- [**cdr-pro**](https://github.com/hadiya-jaydip/cdr-pro) — *TeleTrace Sentinel*: Telecom CDR / Tower Dump / IPDR / SDR investigation suite built with `.NET 10`, ASP.NET Core Minimal APIs, SQLite WAL/FTS5, DuckDB/Parquet & WebView2 geo-mapping
 - [**Free_PDF_Edditor**](https://github.com/hadiya-jaydip/Free_PDF_Edditor) — Client-side, private PDF editor suite built with React & Vite (editing, OCR, converters, and local security vault)
 - [**Free-OCR**](https://github.com/hadiya-jaydip/Free-OCR) — Free, fast OCR web app for extracting text from images and PDFs
 - [**ScanMint-Updates**](https://github.com/hadiya-jaydip/ScanMint-Updates) — Public update distribution feed (`version.json` and signed release APKs) for ScanMint - Fast PDF Scanner
