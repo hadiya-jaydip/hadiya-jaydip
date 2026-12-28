@@ -2,7 +2,7 @@
 
 **Digital Forensics & Incident Response Specialist | Endpoint, Mobile & Telecom Forensics**
 
-📍 United Arab Emirates · ✉️ [jaydiphadiya0233@gmail.com](mailto:jaydiphadiya0233@gmail.com) · [LinkedIn](https://linkedin.com/in/jaydip-hadiya) · [GitHub](https://github.com/hadiya-jaydip)
+📍 United Arab Emirates · ✉️ [jaydiphadiya0233@gmail.com](mailto:jaydiphadiya0233@gmail.com) · [LinkedIn](https://linkedin.com/in/jaydip-hadiya) · [GitHub](https://github.com/hadiya-jaydip) · [Org: Hacking Devil](https://github.com/Hacking-Devil)
 
 ---
 
