@@ -20,6 +20,7 @@
 | [**`Free_PDF_Edditor`**](https://github.com/hadiya-jaydip/Free_PDF_Edditor) | Author | Client-side, private PDF editor suite built with React & Vite (editing, OCR, converters, and local security vault) |
 | [**`Free-OCR`**](https://github.com/hadiya-jaydip/Free-OCR) | Author | Fast OCR web app for extracting text from images and PDFs |
 | [**`ScanMint-Updates`**](https://github.com/hadiya-jaydip/ScanMint-Updates) | Author | Public update distribution feed (`version.json` and signed release APKs) for ScanMint - Fast PDF Scanner |
+| [**`dubai-police-deepfake-forensics`**](https://github.com/hadiya-jaydip/dubai-police-deepfake-forensics) | Author | Research hub & forensic detection blueprint for deepfake detection (Dubai Police project initiative) |
 | **`cdr-pro`** *(private)* | Author | *TeleTrace Sentinel*: Telecom CDR / Tower Dump / IPDR / SDR investigation suite (`.NET 10`, ASP.NET Core Minimal APIs, SQLite WAL/FTS5, DuckDB/Parquet, WebView2 geo-mapping) |
 
 ### In-Progress Security & DFIR Patch Research *(prepared locally — not yet submitted upstream)*
