@@ -38,7 +38,7 @@
 | `mvt-project/androidqf` | [#155](https://github.com/mvt-project/androidqf/issues/155) | Go | Add Android 17 QPR2+ cellular security event collector + mock-ADB tests |
 | `infosec4tc-hub/cs365-sarab` | [#6](https://github.com/infosec4tc-hub/cs365-sarab/issues/6) | Python | Add `sarab report --json` structured output + unit tests |
 
-> **Full GitHub activity:** [View merged PRs](https://github.com/pulls?q=is%3Apr+author%3Ahadiya-jaydip+is%3Amerged) · [View repositories](https://github.com/hadiya-jaydip?tab=repositories) · [View Hacking Devil org](https://github.com/Hacking-Devil)
+> **Full GitHub activity:** [View repositories](https://github.com/hadiya-jaydip?tab=repositories) · [View Hacking Devil org](https://github.com/Hacking-Devil)
 
 ---
 
